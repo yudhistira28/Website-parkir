@@ -85,8 +85,8 @@ parkir/
 | Role     | Username  | Password  |
 |----------|-----------|---------- |
 | Admin    | admin     | admin123  |
-| Petugas  | petugas1  | petugas123|
-| Owner    | owner1    | owner123  |
+| Petugas  | petugas   | petugas123|
+| Owner    | owner     | owner123  |
 
 Segera ubah password melalui menu **Kelola User** / edit profil setelah login pertama kali.
 Akun **Member** dapat didaftarkan sendiri melalui halaman **register** atau melalui alur
